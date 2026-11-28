@@ -26,7 +26,9 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true
+      "createDesktopShortcut": true,
+      "artifactName": "LetsGo-Setup-${version}.${ext}",
+      "shortcutName": "Let's Go"
     }
   },
   "devDependencies": {
