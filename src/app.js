@@ -20,8 +20,28 @@
   // Each unit gets its own icon and color (used for decoration only; text stays high-contrast).
   const UNIT_META = [['👋', '#fbbf24'], ['👪', '#fb7185'], ['🍎', '#34d399'], ['🏠', '#38bdf8'], ['⏰', '#a78bfa'],
     ['🏙️', '#fb923c'], ['⚡', '#f472b6'], ['☀️', '#2dd4bf'], ['✈️', '#818cf8'], ['📜', '#a3e635'],
-    ['🔮', '#c084fc'], ['💬', '#fbbf24'], ['📣', '#fb7185'], ['⚖️', '#38bdf8'], ['👉', '#34d399'],
-    ['⏳', '#fb923c'], ['🩺', '#f472b6'], ['💼', '#2dd4bf'], ['🎉', '#a78bfa'], ['📖', '#818cf8']];
+    ['🔮', '#c084fc'], ['💬', '#fbbf24'], ['🤸', '#fb7185'], ['🏘️', '#34d399'], ['💍', '#38bdf8'],
+    ['🙇', '#a78bfa'], ['🎩', '#fb923c'], ['🏔️', '#f472b6'], ['🔷', '#2dd4bf'], ['🅰️', '#818cf8'],
+    ['🛋️', '#a3e635'], ['🙌', '#c084fc'], ['🦜', '#fbbf24'], ['👻', '#fb7185'], ['🔁', '#34d399'],
+    ['🏦', '#38bdf8'], ['☕', '#a78bfa'], ['🗽', '#fb923c'], ['🍼', '#f472b6'], ['🤝', '#2dd4bf'],
+    ['👆', '#818cf8'], ['🙏', '#a3e635'], ['🌦️', '#c084fc'], ['⛺', '#fbbf24'], ['🤷', '#fb7185'],
+    ['🎲', '#34d399'], ['✉️', '#38bdf8'], ['🧾', '#a78bfa'], ['🍔', '#fb923c'], ['👴', '#f472b6'],
+    ['⌛', '#2dd4bf'], ['🐑', '#818cf8'], ['🛑', '#a3e635'], ['🔀', '#c084fc'], ['👇', '#fbbf24'],
+    ['✅', '#fb7185'], ['💊', '#34d399'], ['💵', '#38bdf8'], ['🎄', '#a78bfa'], ['📚', '#fb923c'],
+    ['📏', '#f472b6'], ['💞', '#2dd4bf'], ['🧹', '#818cf8'], ['🍳', '#a3e635'], ['🌎', '#c084fc'],
+    ['🚗', '#fbbf24'], ['📱', '#fb7185'], ['💡', '#34d399'], ['🤔', '#38bdf8'], ['🗣️', '#a78bfa'],
+    ['🎒', '#fb923c'], ['🔢', '#f472b6'], ['🗺️', '#2dd4bf'], ['👃', '#818cf8'], ['🏛️', '#a3e635'],
+    ['🏅', '#c084fc'], ['👗', '#fbbf24'], ['⛪', '#fb7185'], ['📢', '#34d399'], ['🧩', '#38bdf8'],
+    ['🐶', '#a78bfa'], ['📋', '#fb923c'], ['🍕', '#f472b6'], ['📅', '#2dd4bf'], ['🎸', '#818cf8'],
+    ['🥗', '#a3e635'], ['📦', '#c084fc'], ['👔', '#fbbf24'], ['🚆', '#fb7185'], ['🎬', '#34d399'],
+    ['🧸', '#38bdf8'], ['🎂', '#a78bfa'], ['🚀', '#fb923c'], ['🌟', '#f472b6'], ['🦉', '#2dd4bf'],
+    ['🛒', '#818cf8'], ['🛎️', '#a3e635'], ['🏥', '#c084fc'], ['🔗', '#fbbf24'], ['⚠️', '#fb7185'],
+    ['🎺', '#34d399'], ['🚓', '#38bdf8'], ['🌻', '#a78bfa'], ['🗨️', '#fb923c'], ['❤️', '#f472b6'],
+    ['📍', '#2dd4bf'], ['🧮', '#818cf8'], ['💰', '#a3e635'], ['🎭', '#c084fc'], ['🖼️', '#fbbf24'],
+    ['🐄', '#fb7185'], ['🔨', '#34d399'], ['💻', '#38bdf8'], ['🚨', '#a78bfa'], ['🏕️', '#fb923c'],
+    ['🔧', '#f472b6'], ['🦅', '#2dd4bf'], ['🗳️', '#818cf8'], ['🎯', '#a3e635'], ['🛍️', '#c084fc'],
+    ['🎨', '#fbbf24'], ['💇', '#fb7185'], ['📕', '#34d399'], ['📺', '#38bdf8'], ['🐋', '#a78bfa'],
+    ['🐞', '#fb923c'], ['😴', '#f472b6'], ['🌠', '#2dd4bf'], ['🧷', '#818cf8'], ['🕊️', '#a3e635']];
   const unitMeta = (ui) => { const m = UNIT_META[ui % UNIT_META.length]; return { icon: m[0], color: m[1] }; };
   const SMOKE = new URLSearchParams(location.search).get('smoke') === '1';
   if (SMOKE) document.documentElement.classList.add('still'); // hidden test window can't run CSS animations
@@ -1247,7 +1267,7 @@
   };
   function resetUnitInfo() {
     const ui = Number($('#resetUnitSel').value); const p = unitProgress(ui);
-    $('#resetUnitInfo').textContent = `Unidad ${ui + 1}: ${p.done} de ${p.lv.length} niveles listos, ${p.learned} palabras practicadas, cuento ${p.story ? 'leído' : 'sin leer'}.`;
+    $('#resetUnitInfo').textContent = `Unidad ${ui + 1}: ${p.done} de ${p.lv.length} niveles listos, ${p.learned} palabras practicadas${p.si >= 0 ? `, cuento ${p.story ? "leído" : "sin leer"}` : ""}.`;
   }
   function fillResetUnit() {
     const sel = $('#resetUnitSel'); const keep = sel.value;

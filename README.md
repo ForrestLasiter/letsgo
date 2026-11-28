@@ -7,7 +7,7 @@ A desktop app (Electron) that teaches **English to Spanish speakers**, level by 
 | ![Home](docs/screenshots/home.png) | ![Lesson](docs/screenshots/lesson.png) |
 | ![Story](docs/screenshots/story.png) | ![Verb gym](docs/screenshots/gym.png) |
 
-- **12 units, 72 levels** (60 lessons + a unit test closing each unit), 612 English words and phrases — greetings, numbers, family, "to be", food, home, "there is / there are", time and routines, around town, do/does questions, negatives, "can", weather and clothes, the present continuous, travel, "going to", emergencies, the past (-ed, irregulars, "did"), "will", invitations, appointments, small talk, work, phone calls, phrasal verbs and everyday expressions.
+- **120 units, 720 levels** (600 lessons + a unit test closing each unit), 5,937 English words and phrases — from greetings, numbers and family up through the present perfect, conditionals, phrasal verbs, idioms, false friends, work, health, school, paperwork, church and Bible stories. Every level opens with a tip in Spanish about a mistake Spanish speakers often make.
 - Each level opens with a tip **in Spanish** aimed at the mistakes Spanish speakers really make ("She works" needs the -s, no "I no like", adjectives before the noun, "pants" is always plural...).
 - Question types: pick the meaning, pick the English, **type it in English**, **build the sentence**, **fill in the blank**, **match pairs**, and **listening**.
 - Typing is forgiving where it should be: case, punctuation and contractions don't matter ("I'm" = "I am"), and a one-letter typo in a longer word is accepted with a spelling note.

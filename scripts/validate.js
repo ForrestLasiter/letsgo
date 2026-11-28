@@ -21,6 +21,7 @@ units.forEach((u, ui) => {
       const [e, s] = it; const shown = e.split('/')[0];
       if (en.has(shown)) bad(`${where} duplicate English "${shown}"`); en.add(shown);
       if (es.has(s)) bad(`${where} duplicate Spanish "${s}"`); es.add(s);
+      if (/[()]/.test(e)) bad(`${where} English side has a note in parentheses: "${e}"`);
       if (/[áéíóúñ¿¡]/i.test(e)) bad(`${where} English side looks Spanish: "${e}"`);
       if (s !== s.trim() || e !== e.trim()) bad(`${where} stray spaces in ${JSON.stringify(it)}`);
     }
@@ -56,6 +57,6 @@ stories.forEach((st, i) => {
   if (st.questions.length !== 3) fail('needs 3 questions');
   st.questions.forEach(([q, opts, a]) => { if (!q || opts.length !== 4 || new Set(opts).size !== 4 || !(a >= 0 && a < 4)) fail('bad question: ' + q); });
 });
-if (new Set(stories.map((s) => s.unit)).size !== units.length) { sp++; console.log('  ✗ not exactly one story per unit'); }
+if (new Set(stories.map((s) => s.unit)).size !== stories.length) { sp++; console.log('  ✗ two stories share a unit'); }
 console.log(`${stories.length} stories`); if (sp) process.exit(1); else console.log('stories OK');
 

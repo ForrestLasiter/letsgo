@@ -100,3 +100,27 @@ window.LETSGO_UNITS = [
     ],
   },
 ];
+
+// Units 13+ are written in a compact text form (levels3.js and up):
+//   # Spanish title | English title | Spanish description
+//   ## Level title | Spanish tip
+//   English = Spanish
+window.LETSGO_ADD = (text) => {
+  let unit = null, level = null;
+  for (const raw of text.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith('## ')) {
+      const [title, ...tip] = line.slice(3).split(' | ');
+      level = { title: title.trim(), tip: tip.join(' | ').trim(), items: [] };
+      unit.levels.push(level);
+    } else if (line.startsWith('# ')) {
+      const [title, en, ...desc] = line.slice(2).split(' | ');
+      unit = { title: title.trim(), en: (en || '').trim(), desc: desc.join(' | ').trim(), levels: [] };
+      window.LETSGO_UNITS.push(unit);
+    } else {
+      const at = line.indexOf(' = ');
+      level.items.push(at < 0 ? [line] : [line.slice(0, at).trim(), line.slice(at + 3).trim()]);
+    }
+  }
+};
