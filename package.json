@@ -1,7 +1,7 @@
 {
   "name": "letsgo",
   "productName": "Let's Go",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Aprende inglés nivel por nivel — English for Spanish speakers.",
   "main": "main.js",
   "license": "MIT",

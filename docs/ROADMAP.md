@@ -15,8 +15,11 @@ Built from Vamos, turned around for Spanish speakers learning English.
 - Units 13+ are written in a compact text form (levelsN.js, parsed by LETSGO_ADD at the end of levels.js).
 - Installer: npm run dist → dist/LetsGo-Setup-<version>.exe.
 
+## v0.3.0 — done (2026-11-28)
+- A story for every unit: 108 new stories (units 13–120) in stories2–4.js, each on its unit's topic with 3 questions in Spanish. 120 stories total, like Vamos.
+- New stories are appended in unit order, so saved story progress (kept by index) is unchanged.
+
 ## Next
-- Stories for units 13–120 (only units 1–12 have one; Vamos has a story per unit).
 - Bigger-milestone badges (100 / 300 / 600 levels, 25 / 60 unit tests).
 - Pronunciation pairs (ship/sheep, live/leave).
 - Recorded English audio clips (Piper voice like Vamos) — needs a voice download, ask first.
