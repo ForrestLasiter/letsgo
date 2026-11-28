@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Let's Go! — Aprende inglés</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="topbar">
+    <button class="brand" id="homeBtn" type="button" aria-label="Inicio de Let's Go">
+      <img src="icon.png" alt=""> <span lang="en">Let's Go!</span>
+    </button>
+    <div class="stats" aria-label="Tu progreso">
+      <span class="stat" id="streakStat" title="Días de racha"></span>
+      <span class="stat" id="xpStat" title="XP en total"></span>
+      <span class="stat" id="levelStat" title="Niveles completados"></span>
+    </div>
+    <nav class="actions" aria-label="Principal">
+      <button type="button" class="btn ghost" id="reviewBtn">Repaso</button>
+      <button type="button" class="btn ghost" id="storiesBtn">Cuentos</button>
+      <button type="button" class="btn ghost" id="gymBtn">Verbos</button>
+      <button type="button" class="btn ghost" id="practiceBtn" title="Practica las palabras que más fallas">Práctica</button>
+      <button type="button" class="btn ghost" id="wordsBtn">Palabras</button>
+      <button type="button" class="btn ghost" id="statsBtn">Progreso</button>
+      <button type="button" class="btn ghost" id="settingsBtn">Ajustes</button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog id="settings" aria-labelledby="settingsTitle">
+    <form method="dialog" class="settings-form">
+      <div class="dialog-head">
+        <h2 id="settingsTitle">Ajustes</h2>
+        <button class="btn ghost small" value="close" aria-label="Cerrar ajustes">✕</button>
+      </div>
+
+      <section class="set-group" aria-labelledby="setLookH">
+        <h3 id="setLookH">🎨 Apariencia</h3>
+        <fieldset class="seg">
+          <legend>Tema</legend>
+          <label><input type="radio" name="theme" value="dark"> 🌙 Oscuro</label>
+          <label><input type="radio" name="theme" value="light"> ☀️ Claro</label>
+          <label><input type="radio" name="theme" value="system"> 🖥️ Igual que Windows</label>
+        </fieldset>
+      </section>
+
+      <section class="set-group" aria-labelledby="setSoundH">
+        <h3 id="setSoundH">🔊 Sonido y voz</h3>
+        <label class="row"><input type="checkbox" id="setSound"> Efectos de sonido</label>
+        <div id="voiceBox" class="col-gap">
+          <label class="col" for="setVoice">Voz en inglés
+            <select id="setVoice"></select>
+          </label>
+          <label class="col" for="setRate"><span>Velocidad de la voz <span id="rateVal" class="note"></span></span>
+            <input type="range" id="setRate" min="0.5" max="1.2" step="0.1">
+          </label>
+          <div><button type="button" class="btn ghost small" id="testVoice">▶ Probar la voz</button></div>
+        </div>
+        <p id="noVoice" class="note" hidden></p>
+      </section>
+
+      <section class="set-group" aria-labelledby="setLearnH">
+        <h3 id="setLearnH">🎯 Aprendizaje</h3>
+        <label class="col" for="setGoal">Meta diaria de XP
+          <select id="setGoal">
+            <option value="30">30 XP — tranquilo</option>
+            <option value="50">50 XP — normal</option>
+            <option value="100">100 XP — en serio</option>
+            <option value="200">200 XP — intenso</option>
+          </select>
+        </label>
+        <label class="row"><input type="checkbox" id="setUnlock"> Desbloquear todos los niveles (si ya sabes algo de inglés)</label>
+      </section>
+
+      <section class="set-group danger" aria-labelledby="setDangerH">
+        <h3 id="setDangerH">⚠️ Zona de peligro</h3>
+        <div class="reset-unit">
+          <label class="col" for="resetUnitSel">Reiniciar una unidad
+            <select id="resetUnitSel" aria-describedby="resetUnitInfo"></select>
+          </label>
+          <p class="note" id="resetUnitInfo" aria-live="polite"></p>
+          <div><button type="button" class="btn danger-btn" id="resetUnitBtn">Reiniciar esta unidad</button></div>
+        </div>
+        <hr class="danger-split">
+        <div><button type="button" class="btn danger-btn" id="resetBtn">Borrar todo el progreso</button></div>
+      </section>
+
+      <div class="dialog-actions"><button class="btn primary" value="close">Listo</button></div>
+    </form>
+  </dialog>
+
+  <script src="levels.js"></script>
+  <script src="levels2.js"></script>
+  <script src="verbs.js"></script>
+  <script src="stories.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

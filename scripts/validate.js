@@ -1,0 +1,61 @@
+'use strict';
+// Checks the course content for mistakes that would break questions.
+const fs = require('fs'); const path = require('path'); const vm = require('vm');
+const ctx = { window: {} };
+const FILES = require('./content-files');
+for (const f of FILES.levels) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', f), 'utf8'), ctx);
+const units = ctx.window.LETSGO_UNITS;
+let problems = 0, levels = 0, items = 0;
+const bad = (m) => { problems++; console.log('  ✗ ' + m); };
+units.forEach((u, ui) => {
+  if (!u.title || !u.en || !u.desc) bad(`unit ${ui + 1} missing title/en/desc`);
+  u.levels.forEach((l, li) => {
+    levels++;
+    const where = `U${ui + 1}L${li + 1} "${l.title}"`;
+    if (!l.tip) bad(`${where} has no tip`);
+    if (l.items.length < 8) bad(`${where} has only ${l.items.length} items (need 8+)`);
+    const es = new Set(), en = new Set();
+    for (const it of l.items) {
+      items++;
+      if (!Array.isArray(it) || it.length !== 2 || !it[0] || !it[1]) { bad(`${where} malformed item ${JSON.stringify(it)}`); continue; }
+      const [e, s] = it; const shown = e.split('/')[0];
+      if (en.has(shown)) bad(`${where} duplicate English "${shown}"`); en.add(shown);
+      if (es.has(s)) bad(`${where} duplicate Spanish "${s}"`); es.add(s);
+      if (/[áéíóúñ¿¡]/i.test(e)) bad(`${where} English side looks Spanish: "${e}"`);
+      if (s !== s.trim() || e !== e.trim()) bad(`${where} stray spaces in ${JSON.stringify(it)}`);
+    }
+  });
+  levels++; // unit test
+});
+// The same English must not appear in two levels (word stats and review are keyed by it).
+const seenAt = new Map();
+units.forEach((u, ui) => u.levels.forEach((l, li) => l.items.forEach(([tx]) => {
+  const k = tx.split('/')[0]; const here = `U${ui + 1}L${li + 1}`;
+  if (seenAt.has(k)) bad(`"${k}" is in both ${seenAt.get(k)} and ${here}`); else seenAt.set(k, here);
+})));
+// Every unit needs its own icon/color in UNIT_META (src/app.js).
+const appSrc = fs.readFileSync(path.join(__dirname, '..', 'src', 'app.js'), 'utf8');
+const metaBlock = appSrc.slice(appSrc.indexOf('const UNIT_META = ['), appSrc.indexOf('];', appSrc.indexOf('const UNIT_META = [')));
+const metaCount = (metaBlock.match(/\['[^']+', '#[0-9a-f]{6}'\]/g) || []).length;
+if (metaCount < units.length) bad(`UNIT_META in app.js has ${metaCount} icons but there are ${units.length} units`);
+const icons = [...metaBlock.matchAll(/\['([^']+)', '#/g)].map((m) => m[1].replace(/️/g, ''));
+const dupIcons = icons.filter((x, i) => icons.indexOf(x) !== i);
+if (dupIcons.length) bad(`UNIT_META reuses icons: ${dupIcons.join(' ')}`);
+console.log(`${units.length} units, ${levels} levels (incl. unit tests), ${items} words/phrases`);
+if (problems) { console.log(`${problems} problem(s)`); process.exit(1); } else console.log('content OK');
+
+// Stories
+for (const f of FILES.stories) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', f), 'utf8'), ctx);
+const stories = ctx.window.LETSGO_STORIES; let sp = 0;
+stories.forEach((st, i) => {
+  const where = `story ${i + 1} "${st.title}"`;
+  const fail = (m) => { sp++; console.log('  ✗ ' + where + ': ' + m); };
+  if (!(st.unit >= 1 && st.unit <= units.length)) fail('bad unit');
+  if (st.lines.length < 6) fail('fewer than 6 lines');
+  st.lines.forEach((l) => { if (l.length !== 2 || !l[0] || !l[1]) fail('malformed line'); });
+  if (st.questions.length !== 3) fail('needs 3 questions');
+  st.questions.forEach(([q, opts, a]) => { if (!q || opts.length !== 4 || new Set(opts).size !== 4 || !(a >= 0 && a < 4)) fail('bad question: ' + q); });
+});
+if (new Set(stories.map((s) => s.unit)).size !== units.length) { sp++; console.log('  ✗ not exactly one story per unit'); }
+console.log(`${stories.length} stories`); if (sp) process.exit(1); else console.log('stories OK');
+
