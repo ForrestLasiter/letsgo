@@ -41,7 +41,11 @@
     ['🐄', '#fb7185'], ['🔨', '#34d399'], ['💻', '#38bdf8'], ['🚨', '#a78bfa'], ['🏕️', '#fb923c'],
     ['🔧', '#f472b6'], ['🦅', '#2dd4bf'], ['🗳️', '#818cf8'], ['🎯', '#a3e635'], ['🛍️', '#c084fc'],
     ['🎨', '#fbbf24'], ['💇', '#fb7185'], ['📕', '#34d399'], ['📺', '#38bdf8'], ['🐋', '#a78bfa'],
-    ['🐞', '#fb923c'], ['😴', '#f472b6'], ['🌠', '#2dd4bf'], ['🧷', '#818cf8'], ['🕊️', '#a3e635']];
+    ['🐞', '#fb923c'], ['😴', '#f472b6'], ['🌠', '#2dd4bf'], ['🧷', '#818cf8'], ['🕊️', '#a3e635'],
+    ['🎙️', '#c084fc'], ['🔑', '#fbbf24'], ['☂️', '#fb7185'], ['📼', '#34d399'], ['⏭️', '#38bdf8'],
+    ['🍟', '#a78bfa'], ['🚇', '#fb923c'], ['🏗️', '#f472b6'], ['🗯️', '#2dd4bf'], ['🏷️', '#818cf8'],
+    ['🪢', '#a3e635'], ['🦷', '#c084fc'], ['🏪', '#fbbf24'], ['🦺', '#fb7185'], ['🧽', '#34d399'],
+    ['🦁', '#38bdf8'], ['🏈', '#a78bfa'], ['🤳', '#fb923c'], ['🕯️', '#f472b6'], ['📿', '#2dd4bf']];
   const unitMeta = (ui) => { const m = UNIT_META[ui % UNIT_META.length]; return { icon: m[0], color: m[1] }; };
   const SMOKE = new URLSearchParams(location.search).get('smoke') === '1';
   if (SMOKE) document.documentElement.classList.add('still'); // hidden test window can't run CSS animations

@@ -22,6 +22,10 @@ Built from Vamos, turned around for Spanish speakers learning English.
 ## v0.4.0 — done (2026-11-28)
 - Recorded audio like Vamos: every English word/phrase, story line and Verb Gym form has a clip, made offline with Piper TTS (voice en_US-ljspeech-high, public domain; Opus 24 kbps). scripts/make-audio.js records new texts; validate fails on any text without a clip. Windows voices stay as an option in Ajustes.
 
+## v0.5.0 — done (2026-11-28)
+- **Units 121–140** (+120 levels → 840, 6,805 words/phrases): job interviews, renting a home, insurance, used to / would / be used to, will vs. going to, fast food & drive-thru, bus/train/subway, the passive voice, reported speech, question tags, phrasal verbs (up/out/off), dentist & eye doctor, starting a business, jobsite safety, cleaning work, wild animals & the zoo, football & baseball, social media & online safety, funerals & comfort, Psalms & Bible verses.
+- **20 more stories** (140), 1,008 more recordings (8,127 clips, 33 MB).
+
 ## Next
 - Bigger-milestone badges (100 / 300 / 600 levels, 25 / 60 unit tests).
 - Pronunciation pairs (ship/sheep, live/leave).

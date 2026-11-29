@@ -18,9 +18,9 @@ module.exports = function drive(win, app) {
     try {
       await wait(500);
       if (!(await js(`window.__speechStubbed === true`))) { console.log('SPEECH NOT STUBBED - refusing to run'); app.exit(3); return; }
-      check(await js(`document.querySelectorAll('.tile').length === 720`), '720 level tiles on home');
-      check(await js(`document.querySelectorAll('.tile:disabled').length === 719`), 'only level 1 unlocked at start');
-      check(await js(`document.querySelectorAll('.jump').length === 120`), 'unit jump bar has 120 units');
+      check(await js(`document.querySelectorAll('.tile').length === 840`), '840 level tiles on home');
+      check(await js(`document.querySelectorAll('.tile:disabled').length === 839`), 'only level 1 unlocked at start');
+      check(await js(`document.querySelectorAll('.jump').length === 140`), 'unit jump bar has 140 units');
       check(await js(`(() => { const w = __letsgo.wordOfDay(); const el = document.querySelector('#wotd .wotd-en'); return !!el && el.textContent === w.en.split('/')[0] && !!document.querySelector('#wotd .speak'); })()`), 'word of the day card shows today\'s word with a listen button');
       check(await js(`__letsgo.wordOfDay(new Date(2026, 0, 5)).en === __letsgo.wordOfDay(new Date(2026, 0, 5)).en && new Set([1,2,3,4,5,6,7].map((d) => __letsgo.wordOfDay(new Date(2026, 0, d)).en)).size >= 6`), 'word of the day is stable per date and changes day to day');
       await shot('0-home-top');
@@ -121,7 +121,7 @@ module.exports = function drive(win, app) {
       check(await js(`Object.keys(__letsgo.AUDIO).length > 7000`), 'recorded audio index loaded');
       const dur = await js(`new Promise((res) => { const a = new Audio('audio/' + __letsgo.AUDIO['good morning'] + '.ogg'); a.oncanplaythrough = () => res(a.duration); a.onerror = () => res(-1); a.load(); })`);
       check(dur > 0.3, `clip decodes (good morning = ${Number(dur).toFixed(2)}s)`);
-      check(await js(`!!__letsgo.AUDIO[__letsgo.STORIES[119].lines[0][0]]`), 'last story has recorded lines');
+      check(await js(`!!__letsgo.AUDIO[__letsgo.STORIES[__letsgo.STORIES.length - 1].lines[0][0]]`), 'last story has recorded lines');
       await js(`__letsgo.openStory(0)`);
       check(await js(`[...document.querySelectorAll('button')].some((b) => b.textContent.includes('Léemelo'))`), 'story has Léemelo (read it to me)');
       check(await js(`document.querySelectorAll('.story .speak').length === __letsgo.STORIES[0].lines.length`), 'every story line has a speaker button');
