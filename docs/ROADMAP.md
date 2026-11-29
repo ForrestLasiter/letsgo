@@ -26,6 +26,11 @@ Built from Vamos, turned around for Spanish speakers learning English.
 - **Units 121–140** (+120 levels → 840, 6,805 words/phrases): job interviews, renting a home, insurance, used to / would / be used to, will vs. going to, fast food & drive-thru, bus/train/subway, the passive voice, reported speech, question tags, phrasal verbs (up/out/off), dentist & eye doctor, starting a business, jobsite safety, cleaning work, wild animals & the zoo, football & baseball, social media & online safety, funerals & comfort, Psalms & Bible verses.
 - **20 more stories** (140), 1,008 more recordings (8,127 clips, 33 MB).
 
+## v0.6.0 — done (2026-11-29)
+- **Web version** on GitHub Pages (https://forrestlasiter.github.io/letsgo/), progress in the browser; Windows installers on GitHub Releases.
+- **Units 141–160** (+120 levels → 960, 7,666 words/phrases): phrasal verbs (on/in/down/over), gerunds & infinitives, too & enough, who/which/that, into/through/across, sound-alike words, parents & school, the pharmacy, storms & natural disasters, the DMV, becoming a citizen, taxes, talking with your boss, restaurant work, landscaping, phone calls, dates/addresses/phone numbers, credit & budgets, the life of Jesus, compliments & encouragement.
+- **20 more stories** (160) with recordings.
+
 ## Next
 - Bigger-milestone badges (100 / 300 / 600 levels, 25 / 60 unit tests).
 - Pronunciation pairs (ship/sheep, live/leave).
