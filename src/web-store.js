@@ -8,3 +8,16 @@ if (!window.letsgo) {
     save: async (data) => { try { localStorage.setItem(KEY, JSON.stringify(data)); return true; } catch { return false; } },
   };
 }
+
+// Web version only: offer the Windows app (works offline, keeps progress in a file).
+if (location.protocol.startsWith('http')) { // the desktop app loads from file:
+  const nav = document.querySelector('nav.actions');
+  if (nav) {
+    const a = document.createElement('a');
+    a.className = 'btn ghost';
+    a.href = 'https://github.com/ForrestLasiter/letsgo/releases/latest';
+    a.textContent = '⬇ Descargar para Windows';
+    a.title = 'Instala Let\'s Go en tu computadora con Windows (funciona sin internet)';
+    nav.appendChild(a);
+  }
+}

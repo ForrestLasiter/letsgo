@@ -1,6 +1,8 @@
 # Let's Go! — aprende inglés
 
-A desktop app (Electron) that teaches **English to Spanish speakers**, level by level. It's Vamos turned around: every menu, tip and button is in Spanish, and the lessons are in English.
+An app that teaches **English to Spanish speakers**, level by level. It's Vamos turned around: every menu, tip and button is in Spanish, and the lessons are in English.
+
+**[▶ Úsalo en el navegador / Use it in your browser](https://forrestlasiter.github.io/letsgo/)** · **[⬇ Descargar para Windows / Download for Windows](https://github.com/ForrestLasiter/letsgo/releases/latest)**
 
 | Inicio | Lección |
 |---|---|
@@ -15,11 +17,13 @@ A desktop app (Electron) that teaches **English to Spanish speakers**, level by 
 - **Cuentos** — 140 short English stories, one per unit, with Spanish per line on demand, "Léemelo" read-aloud with line highlighting, and 3 questions each.
 - Daily **Repaso** (spaced repetition), **Práctica** of your weakest words, **Tarjetas** (flashcards), **Palabras** (searchable dictionary, English or Spanish), test out of units, XP, streak, daily goal, 27 badges, and a **Progreso** page with a 12-week calendar.
 - **Recorded audio** for every English word, phrase, story line and verb form (about 8,100 clips, made offline with Piper TTS, voice en_US-ljspeech-high, public domain). Listening works with no Windows voice; a Windows voice (David, Zira, Mark) and the speed can be picked in Ajustes.
-- Progress is saved on this PC only (`%APPDATA%\LetsGo\progress.json`). No accounts, no internet.
+- No accounts. The Windows app saves progress on that PC (`%APPDATA%\LetsGo\progress.json`) and works with no internet. The web version (phones too) saves progress in that browser on that device.
 - Dark, light, or match-Windows theme. Keyboard friendly: 1–4 picks an answer, Enter checks/continues.
 
 ## Run it
-Double-click **`Start Lets Go.cmd`**, or run `npm start`.
+- **Web:** open https://forrestlasiter.github.io/letsgo/ — updated automatically from `src/` on every push to `main`.
+- **Windows:** install `LetsGo-Setup-<version>.exe` from [Releases](https://github.com/ForrestLasiter/letsgo/releases/latest).
+- **From source:** double-click **`Start Lets Go.cmd`**, or run `npm start`.
 
 ## For developers
 - `npm run validate` — checks course content, verb tables and theme contrast (WCAG AA).
