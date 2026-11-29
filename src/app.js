@@ -1254,7 +1254,7 @@
   function fillVoiceSelect() {
     const sel = $('#setVoice');
     const rec = Object.keys(AUDIO).length ? [h('option', { value: '' }, 'Voz grabada incluida')] : [];
-    sel.replaceChildren(...rec, ...voices.map((v) => h('option', { value: v.name }, `Windows: ${v.name} (${v.lang})`)));
+    sel.replaceChildren(...rec, ...voices.map((v) => h('option', { value: v.name }, `${/Windows/.test(navigator.userAgent) ? 'Windows: ' : ''}${v.name} (${v.lang})`)));
     sel.value = systemVoice() ? state.settings.voice : (rec.length ? '' : (voices[0] ? voices[0].name : ''));
     $('#voiceBox').hidden = !hasVoice();
     const nv = $('#noVoice');
