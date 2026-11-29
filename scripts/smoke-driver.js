@@ -117,6 +117,11 @@ module.exports = function drive(win, app) {
       // English is spoken by a Windows voice (stubbed silent in tests).
       check(await js(`__letsgo.canSay('hello')`), 'an English Windows voice is available');
       check(await js(`__letsgo.checkEnglish("I'm fine thank you", 'I am fine, thank you') === 'exact' && __letsgo.checkEnglish('goodbey', 'goodbye') === 'typo' && __letsgo.checkEnglish('hi', 'hello') === 'wrong'`), 'typed English accepts contractions and forgives one typo');
+      // Recorded audio: clips load and decode, and listening works without a Windows voice.
+      check(await js(`Object.keys(__letsgo.AUDIO).length > 7000`), 'recorded audio index loaded');
+      const dur = await js(`new Promise((res) => { const a = new Audio('audio/' + __letsgo.AUDIO['good morning'] + '.ogg'); a.oncanplaythrough = () => res(a.duration); a.onerror = () => res(-1); a.load(); })`);
+      check(dur > 0.3, `clip decodes (good morning = ${Number(dur).toFixed(2)}s)`);
+      check(await js(`!!__letsgo.AUDIO[__letsgo.STORIES[119].lines[0][0]]`), 'last story has recorded lines');
       await js(`__letsgo.openStory(0)`);
       check(await js(`[...document.querySelectorAll('button')].some((b) => b.textContent.includes('Léemelo'))`), 'story has Léemelo (read it to me)');
       check(await js(`document.querySelectorAll('.story .speak').length === __letsgo.STORIES[0].lines.length`), 'every story line has a speaker button');

@@ -14,7 +14,7 @@ A desktop app (Electron) that teaches **English to Spanish speakers**, level by 
 - **Gimnasio de verbos** — 83 English verbs (55 irregular) in 4 forms: he/she/it (+s), simple past, past participle, and -ing. Wrong options are the real mistakes ("goed", "eated"). Spelling counts here.
 - **Cuentos** — 120 short English stories, one per unit, with Spanish per line on demand, "Léemelo" read-aloud with line highlighting, and 3 questions each.
 - Daily **Repaso** (spaced repetition), **Práctica** of your weakest words, **Tarjetas** (flashcards), **Palabras** (searchable dictionary, English or Spanish), test out of units, XP, streak, daily goal, 27 badges, and a **Progreso** page with a 12-week calendar.
-- Speech uses the English voice that comes with Windows (David, Zira, Mark). Pick a voice and speed in Ajustes.
+- **Recorded audio** for every English word, phrase, story line and verb form (about 7,100 clips, made offline with Piper TTS, voice en_US-ljspeech-high, public domain). Listening works with no Windows voice; a Windows voice (David, Zira, Mark) and the speed can be picked in Ajustes.
 - Progress is saved on this PC only (`%APPDATA%\LetsGo\progress.json`). No accounts, no internet.
 - Dark, light, or match-Windows theme. Keyboard friendly: 1–4 picks an answer, Enter checks/continues.
 
@@ -25,4 +25,5 @@ Double-click **`Start Lets Go.cmd`**, or run `npm start`.
 - `npm run validate` — checks course content, verb tables and theme contrast (WCAG AA).
 - `npm run smoke` — plays through the app in a hidden, silent window (speech is stubbed) and saves screenshots to `out/`.
 - `npm run dist` — builds a Windows installer into `dist/`.
+- `node scripts/make-audio.js` — records any new words/story lines (needs Piper + the `en_US-ljspeech-high` voice in `../vamos-tools`, and ffmpeg). `npm run validate` fails if a text has no recording.
 - Add content in `src/levels*.js` (`[English, Spanish]` pairs; `/` separates accepted English alternatives) and `src/stories*.js`. New content files only need a `<script>` tag in `src/index.html`; each new unit needs an icon in `UNIT_META` in `src/app.js`.

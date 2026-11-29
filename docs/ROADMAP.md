@@ -19,8 +19,10 @@ Built from Vamos, turned around for Spanish speakers learning English.
 - A story for every unit: 108 new stories (units 13–120) in stories2–4.js, each on its unit's topic with 3 questions in Spanish. 120 stories total, like Vamos.
 - New stories are appended in unit order, so saved story progress (kept by index) is unchanged.
 
+## v0.4.0 — done (2026-11-28)
+- Recorded audio like Vamos: every English word/phrase, story line and Verb Gym form has a clip, made offline with Piper TTS (voice en_US-ljspeech-high, public domain; Opus 24 kbps). scripts/make-audio.js records new texts; validate fails on any text without a clip. Windows voices stay as an option in Ajustes.
+
 ## Next
 - Bigger-milestone badges (100 / 300 / 600 levels, 25 / 60 unit tests).
 - Pronunciation pairs (ship/sheep, live/leave).
-- Recorded English audio clips (Piper voice like Vamos) — needs a voice download, ask first.
 - Pronunciation tips per level (silent letters, -ed endings, "th").

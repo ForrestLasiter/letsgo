@@ -150,8 +150,8 @@
   const en = (text) => h('span', { lang: 'en' }, text);
 
   // ---------- Speech ----------
-  // English is read by a Windows English voice (every Windows PC has one: David, Zira, Mark...).
-  // Recorded clips (src/audio, LETSGO_AUDIO) are used instead when present.
+  // English is read from recorded clips (src/audio, LETSGO_AUDIO: Piper voice en_US-ljspeech-high).
+  // A Windows English voice (David, Zira, Mark...) can be picked in Settings instead, and covers any text without a clip.
   const AUDIO = window.LETSGO_AUDIO || {};
   let voices = [];
   // One shared audio element for every clip (a new Audio() per clip hits Chromium's player limit).

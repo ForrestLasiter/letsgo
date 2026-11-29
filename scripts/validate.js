@@ -60,3 +60,11 @@ stories.forEach((st, i) => {
 if (new Set(stories.map((s) => s.unit)).size !== stories.length) { sp++; console.log('  ✗ two stories share a unit'); }
 console.log(`${stories.length} stories`); if (sp) process.exit(1); else console.log('stories OK');
 
+// Recorded audio coverage: every English text the app reads aloud has a clip.
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', 'verbs.js'), 'utf8'), ctx);
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', 'audio', 'index.js'), 'utf8'), ctx);
+const audio = ctx.window.LETSGO_AUDIO; const need = require('./audio-texts')(ctx.window);
+const missing = [...need].filter((t) => !audio[t] || !fs.existsSync(path.join(__dirname, '..', 'src', 'audio', audio[t] + '.ogg')));
+console.log(`${need.size - missing.length} / ${need.size} texts have recorded audio`);
+if (missing.length) { console.log('  ✗ missing audio (run: node scripts/make-audio.js):', missing.slice(0, 10).join(' | ')); process.exit(1); } else console.log('audio OK');
+
