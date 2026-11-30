@@ -55,10 +55,10 @@ We will be in touch = Nos comunicaremos con usted
 
 # Rentar una casa | Renting a Home | Buscar casa, firmar el contrato y hablar con el dueño.
 ## Buscar dónde vivir | "Landlord" es el dueño que renta; "tenant" es el inquilino.
-for rent = se renta
+apartment for rent = departamento en renta
 utilities included = servicios incluidos
 pets allowed = se aceptan mascotas
-no smoking = no se permite fumar
+smoke-free building = edificio libre de humo
 to schedule a showing = agendar una visita
 furnished = amueblado
 laundry on site = lavandería en el edificio
@@ -403,7 +403,7 @@ Authorized personnel only = Solo personal autorizado
 Shoes required = Se requieren zapatos
 Credit cards accepted = Se aceptan tarjetas
 Reserved = Reservado
-Sold out = Agotado
+out of stock = sin existencias
 
 # Dijo que... | Reported Speech | Contar lo que otra persona dijo.
 ## Said that | Al contar, el verbo suele ir un paso al pasado: "I am tired" → "She said she was tired".
@@ -485,7 +485,7 @@ I'm late, aren't I? = Llegué tarde, ¿verdad?
 You'll be there, won't you? = Vas a estar ahí, ¿verdad?
 She can cook, can't she? = Ella sabe cocinar, ¿verdad?
 ## Las fáciles | En plática, "right?" y "huh?" sirven casi siempre.
-right? = ¿verdad?
+isn't it? = ¿no es así?
 huh? = ¿eh?
 Isn't that nice? = ¿Verdad que es bonito?
 Don't you think? = ¿No crees?

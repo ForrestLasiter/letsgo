@@ -18,9 +18,9 @@ module.exports = function drive(win, app) {
     try {
       await wait(500);
       if (!(await js(`window.__speechStubbed === true`))) { console.log('SPEECH NOT STUBBED - refusing to run'); app.exit(3); return; }
-      check(await js(`document.querySelectorAll('.tile').length === 960`), '960 level tiles on home');
-      check(await js(`document.querySelectorAll('.tile:disabled').length === 959`), 'only level 1 unlocked at start');
-      check(await js(`document.querySelectorAll('.jump').length === 160`), 'unit jump bar has 160 units');
+      check(await js(`document.querySelectorAll('.tile').length === 1000`), '1000 level tiles on home');
+      check(await js(`document.querySelectorAll('.tile:disabled').length === 999`), 'only level 1 unlocked at start');
+      check(await js(`document.querySelectorAll('.jump').length === 167`), 'unit jump bar has 167 units');
       check(await js(`(() => { const w = __letsgo.wordOfDay(); const el = document.querySelector('#wotd .wotd-en'); return !!el && el.textContent === w.en.split('/')[0] && !!document.querySelector('#wotd .speak'); })()`), 'word of the day card shows today\'s word with a listen button');
       check(await js(`__letsgo.wordOfDay(new Date(2026, 0, 5)).en === __letsgo.wordOfDay(new Date(2026, 0, 5)).en && new Set([1,2,3,4,5,6,7].map((d) => __letsgo.wordOfDay(new Date(2026, 0, d)).en)).size >= 6`), 'word of the day is stable per date and changes day to day');
       await shot('0-home-top');
@@ -196,6 +196,18 @@ module.exports = function drive(win, app) {
       await js(`document.querySelector('input[name=dictFilter][value=learned]').click()`); await wait(100);
       check(await js(`[...document.querySelectorAll('.dict-list .st')].every((x) => !x.classList.contains('st-new')) && document.querySelectorAll('.dict-list .st').length > 0`), 'Learned filter shows only learned words');
       await shot('26-words');
+      // Rules of thumb page.
+      await js(`__letsgo.renderRules()`);
+      check(await js(`document.getElementById('rulesBtn').getAttribute('aria-current') === 'page' && document.querySelectorAll('.rule').length === __letsgo.RULES.length && __letsgo.RULES.length >= 30`), 'Rules page lists every rule');
+      check(await js(`document.querySelectorAll('.rule[open]').length === 0`), 'rules start closed');
+      await js(`document.querySelector('input[name=rulesFilter][value=grammar]').click()`); await wait(100);
+      check(await js(`[...document.querySelectorAll('.rule-tag')].every((t) => t.textContent === 'Gramática')`), 'Grammar filter shows only grammar rules');
+      await js(`document.querySelector('input[name=rulesFilter][value=all]').click()`);
+      await js(`(() => { const i = document.getElementById('rulesSearch'); i.value = "make"; i.dispatchEvent(new Event('input')); })()`); await wait(250);
+      check(await js(`document.querySelectorAll('.rule').length >= 1 && [...document.querySelectorAll('.rule')].every((d) => d.open) && document.body.textContent.includes("do the dishes")`), 'rule search finds and opens matches');
+      check(await js(`[...document.querySelectorAll('.rule-ex li')].every((li) => li.querySelector('.speak'))`), 'every rule example has a speaker button');
+      await shot('31-rules');
+      await js(`(() => { const i = document.getElementById('rulesSearch'); i.value = ''; i.dispatchEvent(new Event('input')); })()`); await wait(200);
       // Current-screen highlight in the top bar.
       await js(`__letsgo.renderStories()`);
       check(await js(`document.getElementById('storiesBtn').getAttribute('aria-current') === 'page' && !document.getElementById('gymBtn').hasAttribute('aria-current')`), 'top bar marks the current screen');

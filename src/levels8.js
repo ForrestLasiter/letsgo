@@ -124,9 +124,9 @@ Hey = Hola (informal)
 What's going on? = ¿Qué está pasando?
 Yo = Oye
 Sup? = ¿Qué onda? (muy informal)
-Long time, no see = Tanto tiempo
+It's been ages! = ¡Hace siglos!
 Catch you later = Nos vemos
-Later! = ¡Al rato!
+Until we meet again! = ¡Hasta que nos volvamos a ver!
 ## Palabras de todos los días | "Cool" es padre, chido. "Awesome" es increíble. "Gonna" es "going to" y "wanna" es "want to".
 awesome = increíble
 gonna = voy a (informal)
@@ -146,7 +146,7 @@ My bad, dude = Perdón, güey
 I'm broke = Estoy quebrado
 I'm starving = Me muero de hambre
 That's sick! = ¡Qué chido!
-No worries = No hay problema
+It's all good = Todo bien
 For real? = ¿De verdad?
 ## Hablar de gente | "Buddy" y "pal" son amigo. "Kid" es niño, pero también se usa para gente joven. "Folks" son los papás o la gente.
 buddy = cuate
@@ -240,7 +240,7 @@ two thousand twenty-five = dos mil veinticinco
 hundreds of people = cientos de personas
 a billion = mil millones
 ## Ordinales | "First, second, third" son primero, segundo, tercero. Los demás terminan en -th: "fourth", "fifth".
-first = primero
+to begin with = para empezar
 second = segundo
 third = tercero
 fourth = cuarto

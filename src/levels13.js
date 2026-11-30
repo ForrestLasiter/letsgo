@@ -289,14 +289,14 @@ I love history = Me encanta la historia
 # Gobierno y votar | Government and Voting | El gobierno, elecciones, la ciudadanía y tus derechos.
 ## El gobierno | "Government" es gobierno. "Congress" es el Congreso. "The Senate" es el Senado.
 government = gobierno
-the President = el Presidente
+the White House = la Casa Blanca
 Congress = el Congreso
 the Senate = el Senado
 the House of Representatives = la Cámara de Representantes
 the Supreme Court = la Corte Suprema
 governor = gobernador
 senator = senador
-the White House = la Casa Blanca
+the Capitol = el Capitolio
 federal = federal
 ## Votar | "Vote" es votar. "Election" es elección. "Ballot" es la boleta.
 to vote = votar

@@ -24,7 +24,7 @@ I've always wanted to try that = Siempre he querido probar eso
 What else do you like to do? = ¿Qué más te gusta hacer?
 ## Mostrar que escuchas | "I see" es ya veo. "Right" y "uh-huh" muestran que estás escuchando. "Oh, wow" muestra sorpresa.
 I see = Ya veo
-Right = Sí, claro
+Exactly right = Exactamente
 Uh-huh = Ajá
 Oh, wow = Oh, guau
 Got it = Entendido
@@ -58,7 +58,7 @@ Have a good night = Que pases buenas noches
 
 # Gustos y disgustos | Likes and Dislikes | Love, hate, enjoy, can't stand y cuándo usar -ing o to.
 ## Love, like, hate | "I love it" es me encanta. "I hate it" es lo odio. "I don't mind" es no me molesta.
-I love it = Me encanta
+I'm crazy about it = Me fascina
 I hate it = Lo odio
 I don't mind = No me molesta
 I can't stand it = No lo soporto
@@ -187,7 +187,7 @@ How much sugar do you want? = ¿Cuánta azúcar quieres?
 How much do you weigh? = ¿Cuánto pesas?
 How much does it cost? = ¿Cuánto cuesta?
 How much do I owe you? = ¿Cuánto te debo?
-not much = no mucho
+nothing new = nada nuevo
 very much = mucho
 so much = tanto
 ## No contables | "Information", "advice", "furniture", "money" y "news" no llevan -s en inglés. Se dice "some advice", no "an advice".
@@ -361,7 +361,7 @@ a cute little puppy = un cachorrito lindo
 ## Muy y bastante | "Very" es muy. "Really" también. "Pretty" es bastante: "pretty good". "Quite" es bastante, más formal.
 very good = muy bueno
 really nice = muy bonito
-pretty good = bastante bueno
+not bad at all = nada mal
 quite expensive = bastante caro
 so beautiful = tan hermoso
 extremely hot = sumamente caliente
@@ -412,7 +412,7 @@ fence = cerca
 field = campo
 tractor = tractor
 hay = paja
-well = pozo
+a water well = un pozo de agua
 stable = establo
 ## Trabajo del campo | "Milk the cows" es ordeñar las vacas. "Feed the animals" es darle de comer a los animales.
 to milk the cows = ordeñar las vacas

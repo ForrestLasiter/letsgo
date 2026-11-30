@@ -194,7 +194,7 @@ Don't do that = No hagas eso
 Never give up = Nunca te rindas
 No smoking = Prohibido fumar
 ## Let's | "Let's" es vamos a: "Let's go" (vámonos). Negativo: "Let's not".
-Let's go = Vámonos
+Let's get going = Vámonos ya
 Let's start = Empecemos
 Let's see = A ver
 Let's take a picture = Tomémonos una foto

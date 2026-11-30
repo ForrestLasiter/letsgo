@@ -442,7 +442,7 @@ for instance = por ejemplo
 instead = en cambio
 otherwise = de lo contrario
 as a result = como resultado
-in fact = de hecho
+as a matter of fact = de hecho, la verdad
 ## Para resumir | "In short" es en resumen. "All in all" es en general. "That's why" es por eso.
 In short = En resumen
 All in all = En general

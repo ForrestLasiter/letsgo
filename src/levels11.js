@@ -286,7 +286,7 @@ She resembles her mother = Se parece a su mamá
 ## Falsos amigos 1 | "Embarrassed" no es embarazada: es avergonzado. Embarazada es "pregnant".
 embarrassed = avergonzado
 pregnant = embarazada
-actually = en realidad
+in fact = de hecho
 currently = actualmente
 library = biblioteca
 bookstore = librería

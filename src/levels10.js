@@ -164,7 +164,7 @@ hard hat = casco
 safety glasses = lentes de seguridad
 gloves = guantes
 safety vest = chaleco de seguridad
-Watch your step = Cuidado donde pisas
+Watch out for the curb = Cuidado con la banqueta
 Wet floor = Piso mojado
 I got hurt at work = Me lastimé en el trabajo
 Report it to your supervisor = Repórtalo a tu supervisor
@@ -394,7 +394,7 @@ bachelor party = despedida de soltero
 bridal shower = despedida de soltera
 going-away party = fiesta de despedida
 We're celebrating our anniversary = Estamos celebrando nuestro aniversario
-Let's celebrate! = ¡A celebrar!
+Let's throw a party! = ¡Hagamos una fiesta!
 It was a beautiful ceremony = Fue una ceremonia muy bonita
 
 # El espacio y la ciencia | Space and Science | Planetas, estrellas, experimentos y descubrimientos.

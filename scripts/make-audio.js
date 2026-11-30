@@ -23,6 +23,7 @@ const FILES = require('./content-files');
 for (const f of [...FILES.levels, ...FILES.stories]) vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src', f), 'utf8'), ctx);
 const texts = new Set();
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src', 'verbs.js'), 'utf8'), ctx);
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src', 'rules.js'), 'utf8'), ctx);
 // Everything the app reads aloud in English: words/phrases, story lines, Verb Gym forms, the Settings voice test.
 for (const t of require('./audio-texts')(ctx.window)) texts.add(t);
 

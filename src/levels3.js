@@ -170,7 +170,7 @@ I'm proud of you = Estoy orgulloso de ti
 # Errores y disculpas | Mistakes and Apologies | Pedir perdón, aceptar disculpas y arreglar las cosas.
 ## Pedir perdón | "Sorry" es para disculparte. "Excuse me" es para pedir permiso o llamar la atención. No son lo mismo.
 I'm so sorry = Lo siento mucho
-Excuse me = Disculpe
+Pardon me = Perdone
 My bad = Fue mi culpa (informal)
 It was my fault = Fue mi culpa
 I apologize = Pido disculpas
@@ -181,7 +181,7 @@ I feel terrible = Me siento fatal
 ## Aceptar disculpas | "Don't worry about it" y "No problem" son respuestas comunes. "It's okay" también funciona.
 It's okay = Está bien
 Don't worry about it = No te preocupes
-No problem = No hay problema
+No sweat = No hay bronca
 No harm done = No pasó nada
 It happens = Pasa
 Apology accepted = Disculpa aceptada
@@ -253,7 +253,7 @@ May I borrow a pen? = ¿Me presta una pluma?
 May I speak to the manager? = ¿Puedo hablar con el gerente?
 May I take a message? = ¿Quiere dejar un mensaje?
 May I help you? = ¿En qué le puedo ayudar?
-Of course = Claro
+Sure thing = Claro que sí
 Sure, go ahead = Sí, adelante
 I'm afraid not = Me temo que no
 ## I'd like... | "I'd like" (I would like) es más educado que "I want". En una tienda o restaurante, mejor di "I'd like a coffee".
@@ -272,8 +272,8 @@ Thank you so much = Muchísimas gracias
 I really appreciate it = Te lo agradezco mucho
 Thanks for your help = Gracias por tu ayuda
 That's very kind of you = Muy amable de tu parte
-You're welcome = De nada
-My pleasure = Con gusto
+My pleasure = Con mucho gusto
+Glad to help = Me alegra ayudar
 Anytime = Cuando quieras
 You saved my life = Me salvaste la vida
 I owe you one = Te debo una

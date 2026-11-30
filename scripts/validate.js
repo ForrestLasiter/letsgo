@@ -29,9 +29,9 @@ units.forEach((u, ui) => {
   levels++; // unit test
 });
 // The same English must not appear in two levels (word stats and review are keyed by it).
-const seenAt = new Map();
+const seenAt = new Map(); // compared without capitals or punctuation, so "Later" and "later!" count as a repeat
 units.forEach((u, ui) => u.levels.forEach((l, li) => l.items.forEach(([tx]) => {
-  const k = tx.split('/')[0]; const here = `U${ui + 1}L${li + 1}`;
+  const k = tx.split('/')[0].toLowerCase().replace(/[¿?¡!.,;:"…]/g, '').replace(/\s+/g, ' ').trim(); const here = `U${ui + 1}L${li + 1}`;
   if (seenAt.has(k)) bad(`"${k}" is in both ${seenAt.get(k)} and ${here}`); else seenAt.set(k, here);
 })));
 // Every unit needs its own icon/color in UNIT_META (src/app.js).
@@ -62,6 +62,18 @@ console.log(`${stories.length} stories`); if (sp) process.exit(1); else console.
 
 // Recorded audio coverage: every English text the app reads aloud has a clip.
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', 'verbs.js'), 'utf8'), ctx);
+// Rules of thumb (Reglas)
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', 'rules.js'), 'utf8'), ctx);
+const rules = ctx.window.LETSGO_RULES || []; let rp = 0;
+rules.forEach((r, i) => {
+  const fail = (m) => { rp++; console.log(`  ✗ rule ${i + 1} "${r.title}": ${m}`); };
+  if (!['words', 'grammar'].includes(r.group)) fail('group must be words or grammar');
+  if (!r.title || !r.rule) fail('needs a title and a rule');
+  if (!Array.isArray(r.examples) || r.examples.length < 2) fail('needs 2+ examples');
+  (r.examples || []).forEach((e) => { if (!Array.isArray(e) || e.length !== 2 || !e[0] || !e[1]) fail('malformed example ' + JSON.stringify(e)); });
+});
+if (new Set(rules.map((r) => r.title)).size !== rules.length) { rp++; console.log('  ✗ two rules have the same title'); }
+console.log(`${rules.length} rules of thumb`); if (rp) process.exit(1); else console.log('rules OK');
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'src', 'audio', 'index.js'), 'utf8'), ctx);
 const audio = ctx.window.LETSGO_AUDIO; const need = require('./audio-texts')(ctx.window);
 const missing = [...need].filter((t) => !audio[t] || !fs.existsSync(path.join(__dirname, '..', 'src', 'audio', audio[t] + '.ogg')));

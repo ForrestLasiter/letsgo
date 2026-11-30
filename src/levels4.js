@@ -114,7 +114,7 @@ Early bird = Madrugador
 
 # Leyendas y supersticiones | Legends and Superstitions | Cuentos de miedo, buena suerte y mala suerte.
 ## Buena y mala suerte | "Good luck" es buena suerte y "bad luck" es mala suerte. "Lucky" es suertudo.
-good luck = buena suerte
+best of luck = mucha suerte
 bad luck = mala suerte
 lucky = con suerte
 unlucky = sin suerte
@@ -326,8 +326,8 @@ orange juice = jugo de naranja
 ## Pedir en la cafetería | Di el tamaño primero: "A large coffee, please". Te van a preguntar "For here or to go?" (¿para aquí o para llevar?).
 A large coffee, please = Un café grande, por favor
 small, medium or large = chico, mediano o grande
-For here or to go? = ¿Para aquí o para llevar?
-To go, please = Para llevar, por favor
+Will that be for here? = ¿Es para comer aquí?
+I'll take it to go = Me lo llevo
 What's your name for the order? = ¿A qué nombre la orden?
 Can I get it with oat milk? = ¿Me lo da con leche de avena?
 extra hot = muy caliente
@@ -438,7 +438,7 @@ She's six months old = Tiene seis meses
 He looks like his dad = Se parece a su papá
 She's growing so fast = Está creciendo muy rápido
 ## Hablar con niños chiquitos | Con niños pequeños se dice "Be careful!" (¡cuidado!), "Gentle!" (despacito) y "Good job!" (¡muy bien!).
-Be careful! = ¡Ten cuidado!
+Watch your step! = ¡Cuidado al pisar!
 Gentle! = ¡Despacito!
 Don't touch that = No toques eso
 Come here, sweetie = Ven aquí, mi amor

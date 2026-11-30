@@ -35,3 +35,8 @@ Built from Vamos, turned around for Spanish speakers learning English.
 - Bigger-milestone badges (100 / 300 / 600 levels, 25 / 60 unit tests).
 - Pronunciation pairs (ship/sheep, live/leave).
 - Pronunciation tips per level (silent letters, -ed endings, "th").
+
+## v0.7.0 — done (2026-11-29)
+- **1,000 levels**: units 161–167 (levels19.js; hotel, factory and warehouse, word families, arguing and making up, soccer, prefixes, Sunday school) and stories 161–167 (stories7.js).
+- **No repeats**: the cross-level check now ignores capitals and punctuation; 33 near-repeats in older units were replaced.
+- **Reglas de oro** (src/rules.js): 17 word rules + 18 grammar rules, explained in Spanish, with recorded English examples, search and Palabras/Gramática filter.

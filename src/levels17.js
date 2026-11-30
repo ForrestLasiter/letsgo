@@ -287,12 +287,12 @@ It's my turn = Me toca a mí
 The tree lost its leaves = El árbol perdió sus hojas
 It's late = Ya es tarde
 The company and its workers = La empresa y sus trabajadores
-It's not fair = No es justo
+That's unfair = Eso es injusto
 It's ready = Ya está listo
 The bird hurt its wing = El pájaro se lastimó el ala
 ## Más parejas | Know y no, right y write, buy y by, hear y here, weak y week: suenan igual.
 I know = Ya sé
-no way = de ninguna manera
+not a chance = ni de chiste
 write a letter = escribir una carta
 buy bread = comprar pan
 by the door = junto a la puerta

@@ -61,12 +61,12 @@ What are you thankful for? = ¿Por qué estás agradecido?
 # Contar historias | Telling Stories | First, then, after that y cómo ordenar lo que pasó.
 ## El orden | Para ordenar una historia: "First" (primero), "Then" (luego), "After that" (después), "Finally" (por último).
 First = Primero
-Then = Luego
-After that = Después de eso
+Afterward = Posteriormente
+Right after = Justo después
 Next = Después
-Finally = Por último
+Last of all = Por último de todo
 At the end = Al final
-Later = Más tarde
+Eventually = Con el tiempo
 Meanwhile = Mientras tanto
 At the same time = Al mismo tiempo
 Before that = Antes de eso
@@ -103,7 +103,7 @@ And I was like, "No way" = Y yo de: "No puede ser"
 She asked if I was okay = Me preguntó si estaba bien
 He promised he would come = Prometió que vendría
 ## Terminar el cuento | "In the end" es al final. "Lesson learned" es lección aprendida.
-In the end = Al final
+Ultimately = A fin de cuentas
 Everything turned out fine = Todo salió bien
 It was the best day ever = Fue el mejor día de mi vida
 I'll never do that again = Nunca vuelvo a hacer eso

@@ -469,7 +469,7 @@ That was a great idea = Fue una gran idea
 You nailed it = Te quedó perfecto
 You've worked so hard = Has trabajado muchísimo
 ## Dar ánimo | Para alguien que está batallando: "Hang in there".
-You can do it = Tú puedes
+You can make it = Lo puedes lograr
 It will get better = Va a mejorar
 Take it one day at a time = Un día a la vez
 Everyone makes mistakes = Todos cometemos errores
@@ -483,7 +483,7 @@ I'm lucky to have you = Tengo suerte de tenerte
 I couldn't have done it without you = No lo hubiera logrado sin ti
 You always make me laugh = Siempre me haces reír
 Thanks for being there = Gracias por estar ahí
-You're the best = Eres lo máximo
+You're amazing = Eres increíble
 I appreciate you = Te aprecio
 You're a blessing to us = Eres una bendición para nosotros
 I'm grateful for you = Estoy agradecido por ti
