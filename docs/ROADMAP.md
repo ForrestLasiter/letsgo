@@ -40,3 +40,6 @@ Built from Vamos, turned around for Spanish speakers learning English.
 - **1,000 levels**: units 161–167 (levels19.js; hotel, factory and warehouse, word families, arguing and making up, soccer, prefixes, Sunday school) and stories 161–167 (stories7.js).
 - **No repeats**: the cross-level check now ignores capitals and punctuation; 33 near-repeats in older units were replaced.
 - **Reglas de oro** (src/rules.js): 17 word rules + 18 grammar rules, explained in Spanish, with recorded English examples, search and Palabras/Gramática filter.
+
+## v0.8.0 — done (2026-11-29)
+- Reglas de oro: 27 more (13 words, 14 grammar), now 62: th, short vs. long vowels, no e before s, contractions, its/it's, bring/take, lend/borrow, fun/funny, too/very, used to, -ing after prepositions, if clauses, for/since, ago, tag questions, passive, his/her, have to and more. Word rules list before grammar.
